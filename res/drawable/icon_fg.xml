@@ -1,0 +1,6 @@
+<!-- Written by icon.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M32,30h44a4,4 0,0 1,4 4v2h-52v-2a4,4 0,0 1,4 -4z"/>
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M30,38h48a7,7 0,0 1,7 7v26a7,7 0,0 1,-7 7h-48a7,7 0,0 1,-7 -7v-26a7,7 0,0 1,7 -7zM48.94 48.44H63.00C64.58 48.44 65.81 49.67 65.81 51.25V59.69C65.81 61.26 64.58 62.50 63.00 62.50H62.44V54.06C62.44 52.83 61.43 51.81 60.19 51.81H46.12V51.25C46.12 49.67 47.36 48.44 48.94 48.44ZM44.44 54.06H58.50C59.74 54.06 60.19 54.85 60.19 55.75V56.88H42.19V55.75C42.19 54.85 43.20 54.06 44.44 54.06ZM42.19 59.69H60.19V65.31C60.19 66.55 59.18 67.56 57.94 67.56H44.44C43.20 67.56 42.19 66.55 42.19 65.31Z"/>
+</vector>

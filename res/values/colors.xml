@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_bg">#E8E3DB</color>
+    <color name="leather">#222120</color>
+    <color name="stitch">#A39C94</color>
+    <color name="thread">#F6F1EA</color>
+    <color name="ink">#2A0F1A</color>
+</resources>
