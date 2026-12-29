@@ -33,7 +33,7 @@ final class Prefs {
         return c.getResources().getConfiguration().getLocales().get(0);
     }
 
-    /** "deniz.aksoy@gmail.com" is shown as "deniz.aksoy"; other domains stay, so equal names can be told apart. */
+    /** "furkan.karapinar@gmail.com" is shown as "furkan.karapinar"; other domains stay, so equal names can be told apart. */
     static String label(Context c, String mail) {
         String id = mail.endsWith("@gmail.com") ? mail.substring(0, mail.length() - 10) : mail;
         return hide(c) ? id.substring(0, Math.min(3, id.length())) + "•••" : id;

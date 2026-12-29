@@ -4,7 +4,7 @@
 
 **Root'lu bir Android telefonda uygulama içi satın almaların hangi Google hesabından ödeneceğini seçin. Uygulama silmeden, hesaptan çıkmadan, veri temizlemeden.**
 
-[English](README.md)
+[English](README.md) | **Türkçe** | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Português](README.pt.md) | [Русский](README.ru.md)
 
 > [!IMPORTANT]
 > **Root** gerekir. Uygulama, Play Store'un kendi veritabanını değiştirir; bir Play Store güncellemesi onu
@@ -12,9 +12,9 @@
 
 | Tanıtım | Hesaplar | Ayarlar | Renkler |
 |---|---|---|---|
-| ![Animasyonlu tanıtım: bir el kartı cepten yukarı çekiyor, sonra yana kaydırıyor](docs/guide-tr.gif) | ![Ana ekran: ödeme yapan hesap cüzdanın dışında, diğerleri cepte](docs/main-tr.jpg) | ![Ayarlar: dil, deri rengi, gizlilik, kutucuk, geri yükleme](docs/settings-tr.jpg) | ![Aynı ekran lacivert deriyle](docs/navy-tr.jpg) |
+| ![Animasyonlu tanıtım: bir el kartı cepten yukarı çekiyor, sonra yana kaydırıyor](docs/guide-tr.gif) | ![Ana ekran: ödeme yapan hesap cüzdanın dışında, diğerleri cepte](docs/main-tr.jpg) | ![Ayarlar: dil, deri rengi, gizlilik, kutucuk, geri yükleme](docs/settings-tr.jpg) | ![Aynı ekran lacivert deriyle](docs/color-tr.jpg) |
 
-*Ekran görüntülerindeki hesaplar, adlar ve fotoğraflar uydurmadır. Uygulamanın örnek veriyle doldurulmuş bir kopyasından alındı.*
+*Görüntülerdeki hesaplar ve fotoğraflar örnektir; uygulamanın örnek verili bir kopyasında çekildi.*
 
 ## Neden yazdım
 
@@ -156,6 +156,7 @@ varsayılan klasöründe değilse `ANDROID_HOME` değişkenini ayarlayın. Kendi
 | `Core.java` | Root tarafı: veritabanlarını okur ve yazar, yedekler, geri yükler |
 | `Wallet.java` | `Core`'u çalıştırır, çıktısını hesaplara çevirir |
 | `MainActivity.java` | Cüzdan ekranı ve kaydırma |
+| `GuideActivity.java` | Animasyonlu tanıtım |
 | `CardView.java`, `PocketView.java`, `Skin.java` | Çizim: kartlar, cep, deri |
 | `SettingsActivity.java`, `Prefs.java` | Ayarlar ve diller |
 | `SwitchTile.java` | Hızlı Ayarlar kutucuğu |

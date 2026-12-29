@@ -4,7 +4,7 @@
 
 **Choose which Google account pays for in-app purchases on a rooted Android phone. No app is uninstalled, no account is signed out, no data is cleared.**
 
-[Türkçe](README.tr.md)
+**English** | [Türkçe](README.tr.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Português](README.pt.md) | [Русский](README.ru.md)
 
 > [!IMPORTANT]
 > Requires **root**. It edits a private Play Store database, so a Play Store update can break it.
@@ -12,9 +12,9 @@
 
 | Guide | Accounts | Settings | Colours |
 |---|---|---|---|
-| ![Animated guide: a hand drags a card up out of the pocket, then browses sideways](docs/guide-en.gif) | ![Main screen: the paying account outside the wallet, the others in the pocket](docs/main-en.jpg) | ![Settings: language, leather colour, privacy, tile, restore](docs/settings-en.jpg) | ![The same screen in burgundy leather](docs/burgundy-en.jpg) |
+| ![Animated guide: a hand drags a card up out of the pocket, then browses sideways](docs/guide-en.gif) | ![Main screen: the paying account outside the wallet, the others in the pocket](docs/main-en.jpg) | ![Settings: language, leather colour, privacy, tile, restore](docs/settings-en.jpg) | ![The same screen in burgundy leather](docs/color-en.jpg) |
 
-*Accounts, names and photos in the screenshots are made up. They come from a copy of the app filled with sample data.*
+*Accounts and photos in the screenshots are sample data, taken in a copy of the app made for this.*
 
 ## Why it exists
 
@@ -154,6 +154,7 @@ because the signing keys differ.
 | `Core.java` | Root side: reads and writes the databases, backup, restore |
 | `Wallet.java` | Runs `Core` and turns its output into accounts |
 | `MainActivity.java` | Wallet screen and swiping |
+| `GuideActivity.java` | Animated guide |
 | `CardView.java`, `PocketView.java`, `Skin.java` | Drawing: cards, pocket, leather |
 | `SettingsActivity.java`, `Prefs.java` | Settings and languages |
 | `SwitchTile.java` | Quick Settings tile |
