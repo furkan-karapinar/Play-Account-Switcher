@@ -18,7 +18,7 @@
     <string name="retry">Повторить</string>
     <string name="root_yes">Root-доступ есть</string>
     <string name="root_no">Нет root-доступа</string>
-    <string name="no_root">Нет root-доступа. Разрешите root для Play Hesap в KernelSU или Magisk.</string>
+    <string name="no_root">Нет root-доступа. Разрешите root для Play Account Switcher в KernelSU или Magisk.</string>
     <string name="play_unreadable">Не удалось прочитать данные Play Маркета.</string>
     <string name="error">Ошибка: %s</string>
     <string name="unusable">Недоступен ни в одном приложении</string>
@@ -38,7 +38,7 @@
     <string name="hide_sub">Частично скрывает адрес почты и имя на картах.</string>
     <string name="tile_add">Добавить плитку быстрых настроек</string>
     <string name="tile_add_sub">Переход к следующему аккаунту из шторки уведомлений.</string>
-    <string name="tile_manual">Измените панель быстрых настроек и перетащите плитку Play Hesap.</string>
+    <string name="tile_manual">Измените панель быстрых настроек и перетащите плитку Play Account Switcher.</string>
     <string name="restore">Вернуть исходные аккаунты</string>
     <string name="restore_sub">Каждое приложение вернётся к аккаунту до первой смены.</string>
     <string name="restore_none">Возвращать нечего: аккаунт ещё не меняли.</string>
@@ -51,4 +51,16 @@
     <string name="source">Исходный код на GitHub</string>
     <string name="tile_switching">Смена…</string>
     <string name="tile_single">Нет другого аккаунта</string>
+    <string name="help">Как пользоваться</string>
+    <string name="guide_card">Аккаунт %d</string>
+    <string name="guide_root_title">Нужен root-доступ</string>
+    <string name="guide_root">Запись об аккаунте в Play Маркете можно изменить только с root. Разрешите доступ для Play Account Switcher в KernelSU или Magisk. Без root приложение не работает.</string>
+    <string name="guide_up_title">Смахните вверх, чтобы выбрать</string>
+    <string name="guide_up">Вытяните карту из кармана вверх. Все приложения, доступные этому аккаунту, будут списывать оплату с него.</string>
+    <string name="guide_side_title">Листайте вбок, чтобы найти</string>
+    <string name="guide_side">Если аккаунтов больше двух, листайте влево и вправо, чтобы найти остальные.</string>
+    <string name="guide_next">Далее</string>
+    <string name="guide_skip">Пропустить</string>
+    <string name="guide_start">Начать</string>
+    <string name="developer">Разработчик</string>
 </resources>

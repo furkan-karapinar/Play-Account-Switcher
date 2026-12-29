@@ -9,7 +9,8 @@ import java.util.Locale;
 final class Prefs {
     /** Folder names under res/values-*, in the order the language list shows them. "" follows the system. */
     static final String[] LANGUAGES = {"", "en", "tr", "de", "fr", "es", "it", "pt", "ru"};
-    static final String LANGUAGE = "language", SKIN = "skin", HIDE = "hide", ACTIVE = "active", BACKUP = "backup";
+    static final String LANGUAGE = "language", SKIN = "skin", HIDE = "hide", ACTIVE = "active", BACKUP = "backup",
+            GUIDE = "guide";
 
     static SharedPreferences of(Context c) {
         return c.getSharedPreferences("app", Context.MODE_PRIVATE);

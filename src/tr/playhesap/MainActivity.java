@@ -48,7 +48,7 @@ public class MainActivity extends Activity {
     private String active, working, front, top;
     private boolean busy;
     private int insetTop, insetBottom, pocketTop, slotTop;
-    private ImageView gear;
+    private ImageView gear, help;
     private String look;
     /** The Quick Settings tile switched the account while this screen was open. */
     private final SharedPreferences.OnSharedPreferenceChangeListener outside = (p, key) -> {
@@ -125,16 +125,8 @@ public class MainActivity extends Activity {
         pocket.addView(rootState, sp);
         wallet.addView(pocket);
 
-        gear = new ImageView(this);
-        gear.setImageResource(R.drawable.gear);
-        gear.setScaleType(ImageView.ScaleType.CENTER);
-        gear.setContentDescription(getString(R.string.settings));
-        gear.setElevation(dp(15)); // above the pocket
-        gear.setOutlineProvider(null);
-        gear.setBackground(new android.graphics.drawable.RippleDrawable(
-                android.content.res.ColorStateList.valueOf(0x33FFFFFF), null, null));
-        gear.setOnClickListener(v -> startActivity(new Intent(this, SettingsActivity.class)));
-        wallet.addView(gear);
+        gear = corner(R.drawable.gear, R.string.settings, SettingsActivity.class);
+        help = corner(R.drawable.help, R.string.help, GuideActivity.class);
 
         scroll = new ScrollView(this);
         scroll.setFillViewport(true);
@@ -155,10 +147,27 @@ public class MainActivity extends Activity {
         setContentView(scroll);
     }
 
+    /** A small button in a bottom corner. */
+    private ImageView corner(int icon, int name, Class<?> screen) {
+        ImageView v = new ImageView(this);
+        v.setImageResource(icon);
+        v.setScaleType(ImageView.ScaleType.CENTER);
+        v.setContentDescription(getString(name));
+        v.setElevation(dp(15)); // above the pocket
+        v.setOutlineProvider(null);
+        v.setBackground(new android.graphics.drawable.RippleDrawable(
+                android.content.res.ColorStateList.valueOf(0x33FFFFFF), null, null));
+        v.setOnClickListener(x -> startActivity(new Intent(this, screen)));
+        wallet.addView(v);
+        return v;
+    }
+
     @Override
     protected void onStart() {
         super.onStart();
-        if (!look.equals(look())) recreate(); // language, leather or masking changed in the settings
+        // The guide comes first, so that the root prompt does not appear unexplained.
+        if (!prefs.getBoolean(Prefs.GUIDE, false)) startActivity(new Intent(this, GuideActivity.class));
+        else if (!look.equals(look())) recreate(); // language, leather or masking changed in the settings
         else if (!busy) load(null);
         prefs.registerOnSharedPreferenceChangeListener(outside);
     }
@@ -466,6 +475,8 @@ public class MainActivity extends Activity {
         pocket.setTranslationY(pocketTop);
         size(gear, dp(48), dp(48), w - dp(48) - dp(8));
         gear.setTranslationY(total - insetBottom - dp(48) - dp(8));
+        size(help, dp(48), dp(48), dp(8));
+        help.setTranslationY(gear.getTranslationY());
 
         float slotAlpha = out == null && !cards.isEmpty() ? 1f : 0f;
         if (animate) slot.animate().alpha(slotAlpha).setDuration(250); else slot.setAlpha(slotAlpha);

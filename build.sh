@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds PlayHesap.apk without Gradle. Needs bash, JDK 17+, and the Android SDK (platform 36, build-tools 36.0.0).
+# Builds PlayAccountSwitcher.apk without Gradle. Needs bash, JDK 17+, and the Android SDK (platform 36, build-tools 36.0.0).
 #   ./build.sh                       signed with the Android debug key
 #   KEYSTORE=my.keystore KEY_PASS=... ./build.sh
 #   EXTRA_RES=dir OUT=name.apk PACKAGE=other.name ./build.sh     resource overlay, output name, package name
@@ -9,7 +9,7 @@ win() { if command -v cygpath >/dev/null; then cygpath -m "$1"; else echo "$1"; 
 SDK=$(win "${ANDROID_HOME:-$([ -n "${LOCALAPPDATA:-}" ] && echo "$LOCALAPPDATA/Android/Sdk" || echo "$HOME/Android/Sdk")}")
 B=$SDK/build-tools/36.0.0; J=$SDK/platforms/android-36/android.jar
 O=$(win "$(mktemp -d)"); trap 'rm -rf "$O"' EXIT
-OUT=${OUT:-PlayHesap.apk}; KEYSTORE=${KEYSTORE:-$HOME/.android/debug.keystore}
+OUT=${OUT:-PlayAccountSwitcher.apk}; KEYSTORE=${KEYSTORE:-$HOME/.android/debug.keystore}
 export KEY_PASS=${KEY_PASS:-android}
 mkdir "$O/c"
 "$B/aapt2" compile --dir res -o "$O/res.zip"

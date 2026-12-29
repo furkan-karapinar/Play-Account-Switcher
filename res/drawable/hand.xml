@@ -1,0 +1,8 @@
+<!-- The fingertip is at (20, 4). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="60dp" android:height="75dp"
+    android:viewportWidth="48" android:viewportHeight="60">
+    <path android:fillColor="#FFFFFF" android:strokeColor="#2A0F1A" android:strokeWidth="2" android:strokeLineJoin="round"
+        android:pathData="M20,4C17,4 14.8,6.2 14.8,9.2V33L11,29.5C8.8,27.5 5.6,27.6 3.8,29.6C2.2,31.5 2.4,34 4,36L16,51C18.5,54.2 22,56 26,56H32C39.5,56 44,51 44,44V30.5C44,28 42.2,26.2 40,26.2C38.6,26.2 37.4,26.8 36.6,27.8C36.2,25.6 34.4,24.2 32.3,24.2C30.9,24.2 29.6,24.9 28.8,26C28.3,24 27,22.8 25.2,22.6V9.2C25.2,6.2 23,4 20,4Z"/>
+    <path android:strokeColor="#2A0F1A" android:strokeWidth="1.8" android:strokeLineCap="round"
+        android:pathData="M25.2,23V34M29,26.5V35M36.7,28.3V36"/>
+</vector>

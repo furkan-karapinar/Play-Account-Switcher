@@ -18,7 +18,7 @@
     <string name="retry">Erneut versuchen</string>
     <string name="root_yes">Root-Zugriff erteilt</string>
     <string name="root_no">Kein Root-Zugriff</string>
-    <string name="no_root">Kein Root-Zugriff erhalten. Erlaube Root für Play Hesap in KernelSU oder Magisk.</string>
+    <string name="no_root">Kein Root-Zugriff erhalten. Erlaube Root für Play Account Switcher in KernelSU oder Magisk.</string>
     <string name="play_unreadable">Die Play-Store-Daten konnten nicht gelesen werden.</string>
     <string name="error">Fehler: %s</string>
     <string name="unusable">In keiner App nutzbar</string>
@@ -38,7 +38,7 @@
     <string name="hide_sub">Maskiert E-Mail-Adresse und Namen auf den Karten.</string>
     <string name="tile_add">Schnelleinstellungs-Kachel hinzufügen</string>
     <string name="tile_add_sub">Wechsle in der Benachrichtigungsleiste zum nächsten Konto.</string>
-    <string name="tile_manual">Bearbeite die Schnelleinstellungen und ziehe die Kachel „Play Hesap“ hinein.</string>
+    <string name="tile_manual">Bearbeite die Schnelleinstellungen und ziehe die Kachel „Play Account Switcher“ hinein.</string>
     <string name="restore">Ursprüngliche Konten wiederherstellen</string>
     <string name="restore_sub">Jede App erhält das Konto von vor dem ersten Wechsel zurück.</string>
     <string name="restore_none">Nichts wiederherzustellen: Es wurde noch kein Konto gewechselt.</string>
@@ -51,4 +51,16 @@
     <string name="source">Quellcode auf GitHub</string>
     <string name="tile_switching">Wechselt…</string>
     <string name="tile_single">Kein weiteres Konto</string>
+    <string name="help">So funktioniert’s</string>
+    <string name="guide_card">Konto %d</string>
+    <string name="guide_root_title">Root ist erforderlich</string>
+    <string name="guide_root">Der Kontoeintrag im Play Store lässt sich nur mit Root ändern. Erlaube Play Account Switcher in KernelSU oder Magisk. Ohne Root funktioniert die App nicht.</string>
+    <string name="guide_up_title">Zum Wählen nach oben wischen</string>
+    <string name="guide_up">Zieh eine Karte nach oben aus der Tasche. Alle Apps, die dieses Konto nutzen können, buchen dann davon ab.</string>
+    <string name="guide_side_title">Zum Blättern seitlich wischen</string>
+    <string name="guide_side">Bei mehr als zwei Konten findest du die anderen durch Wischen nach links und rechts.</string>
+    <string name="guide_next">Weiter</string>
+    <string name="guide_skip">Überspringen</string>
+    <string name="guide_start">Los geht’s</string>
+    <string name="developer">Entwickler</string>
 </resources>

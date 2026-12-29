@@ -31,7 +31,7 @@ import java.util.Locale;
 
 /** Language, leather colour, privacy, the Quick Settings tile and the way back to the original accounts. */
 public class SettingsActivity extends Activity {
-    static final String SOURCE = "https://github.com/furkan-karapinar/Play-Hesap";
+    static final String PROFILE = "https://github.com/furkan-karapinar", SOURCE = PROFILE + "/Play-Account-Switcher";
     private ScrollView scroll;
     private LinearLayout page;
     private TextView skinName, restoreNote;
@@ -106,13 +106,9 @@ public class SettingsActivity extends Activity {
                 ? R.string.restore_sub : R.string.restore_none);
         restore.setOnClickListener(v -> askRestore());
 
-        row(getString(R.string.source), getString(R.string.about, version()), null).setOnClickListener(v -> {
-            try {
-                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(SOURCE)));
-            } catch (ActivityNotFoundException e) {
-                say(SOURCE);
-            }
-        });
+        row(getString(R.string.source), getString(R.string.about, version()), null).setOnClickListener(v -> open(SOURCE));
+        row(getString(R.string.developer), "Furkan Karapınar\n" + PROFILE.substring(8), null)
+                .setOnClickListener(v -> open(PROFILE));
 
         scroll = new ScrollView(this);
         scroll.setFillViewport(true);
@@ -306,6 +302,14 @@ public class SettingsActivity extends Activity {
     }
 
     // ---- small things ----
+
+    private void open(String url) {
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+        } catch (ActivityNotFoundException e) {
+            say(url);
+        }
+    }
 
     private void say(String s) {
         new AlertDialog.Builder(this).setMessage(s).setPositiveButton(android.R.string.ok, null).show();

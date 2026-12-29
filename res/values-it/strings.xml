@@ -18,7 +18,7 @@
     <string name="retry">Riprova</string>
     <string name="root_yes">Accesso root concesso</string>
     <string name="root_no">Nessun accesso root</string>
-    <string name="no_root">Accesso root non ottenuto. Consenti il root a Play Hesap in KernelSU o Magisk.</string>
+    <string name="no_root">Accesso root non ottenuto. Consenti il root a Play Account Switcher in KernelSU o Magisk.</string>
     <string name="play_unreadable">Impossibile leggere i dati del Play Store.</string>
     <string name="error">Errore: %s</string>
     <string name="unusable">Non utilizzabile in nessuna app</string>
@@ -38,7 +38,7 @@
     <string name="hide_sub">Maschera l’indirizzo email e il nome sulle carte.</string>
     <string name="tile_add">Aggiungi riquadro Impostazioni rapide</string>
     <string name="tile_add_sub">Passa all’account successivo dal pannello delle notifiche.</string>
-    <string name="tile_manual">Modifica le Impostazioni rapide e trascina il riquadro Play Hesap.</string>
+    <string name="tile_manual">Modifica le Impostazioni rapide e trascina il riquadro Play Account Switcher.</string>
     <string name="restore">Ripristina gli account originali</string>
     <string name="restore_sub">Ogni app torna all’account usato prima del primo cambio.</string>
     <string name="restore_none">Niente da ripristinare: nessun account è stato ancora cambiato.</string>
@@ -51,4 +51,16 @@
     <string name="source">Codice sorgente su GitHub</string>
     <string name="tile_switching">Cambio…</string>
     <string name="tile_single">Nessun altro account</string>
+    <string name="help">Come si usa</string>
+    <string name="guide_card">Account %d</string>
+    <string name="guide_root_title">Serve il root</string>
+    <string name="guide_root">L’account registrato dal Play Store si può cambiare solo con il root. Autorizza Play Account Switcher in KernelSU o Magisk. Senza root l’app non funziona.</string>
+    <string name="guide_up_title">Scorri in alto per scegliere</string>
+    <string name="guide_up">Tira una carta fuori dalla tasca. Tutte le app che possono usare quell’account addebiteranno lì.</string>
+    <string name="guide_side_title">Scorri di lato per cercare</string>
+    <string name="guide_side">Con più di due account, scorri a sinistra e a destra per trovare gli altri.</string>
+    <string name="guide_next">Avanti</string>
+    <string name="guide_skip">Salta</string>
+    <string name="guide_start">Inizia</string>
+    <string name="developer">Sviluppatore</string>
 </resources>

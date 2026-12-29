@@ -18,7 +18,7 @@
     <string name="retry">Yeniden dene</string>
     <string name="root_yes">Root izni var</string>
     <string name="root_no">Root izni yok</string>
-    <string name="no_root">Root izni alınamadı. KernelSU ya da Magisk’te Play Hesap için root iznini aç.</string>
+    <string name="no_root">Root izni alınamadı. KernelSU ya da Magisk’te Play Account Switcher için root iznini aç.</string>
     <string name="play_unreadable">Play Store kayıtları okunamadı.</string>
     <string name="error">Hata: %s</string>
     <string name="unusable">Hiçbir uygulamada kullanılamıyor</string>
@@ -38,7 +38,7 @@
     <string name="hide_sub">Kartlardaki e-posta adresini ve adı maskeler.</string>
     <string name="tile_add">Hızlı Ayarlar kutucuğu ekle</string>
     <string name="tile_add_sub">Bildirim panelinden sıradaki hesaba geç.</string>
-    <string name="tile_manual">Hızlı Ayarlar panelini düzenleyip Play Hesap kutucuğunu sürükle.</string>
+    <string name="tile_manual">Hızlı Ayarlar panelini düzenleyip Play Account Switcher kutucuğunu sürükle.</string>
     <string name="restore">İlk haline döndür</string>
     <string name="restore_sub">Her uygulama ilk değişiklikten önceki hesabına döner.</string>
     <string name="restore_none">Geri yüklenecek bir şey yok: henüz hesap değiştirilmedi.</string>
@@ -51,4 +51,16 @@
     <string name="source">GitHub’daki kaynak kodu</string>
     <string name="tile_switching">Değişiyor…</string>
     <string name="tile_single">Başka hesap yok</string>
+    <string name="help">Nasıl kullanılır</string>
+    <string name="guide_card">Hesap %d</string>
+    <string name="guide_root_title">Root gerekli</string>
+    <string name="guide_root">Play Store’un hesap kaydı ancak root ile değişir. KernelSU ya da Magisk’te Play Account Switcher’a izin ver. Uygulama root olmadan çalışmaz.</string>
+    <string name="guide_up_title">Seçmek için yukarı kaydır</string>
+    <string name="guide_up">Kartı cepten yukarı çek. O hesabı kullanabilen bütün uygulamalar ödemeyi ondan alır.</string>
+    <string name="guide_side_title">Aramak için yana kaydır</string>
+    <string name="guide_side">İkiden fazla hesabın varsa diğerlerini sağa sola kaydırarak bul.</string>
+    <string name="guide_next">İleri</string>
+    <string name="guide_skip">Geç</string>
+    <string name="guide_start">Başla</string>
+    <string name="developer">Geliştiren</string>
 </resources>

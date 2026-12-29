@@ -1,4 +1,6 @@
-# Play Hesap
+![Play Account Switcher: a card being pulled out of a leather wallet](docs/banner-en.jpg)
+
+# Play Account Switcher
 
 **Choose which Google account pays for in-app purchases on a rooted Android phone. No app is uninstalled, no account is signed out, no data is cleared.**
 
@@ -8,9 +10,9 @@
 > Requires **root**. It edits a private Play Store database, so a Play Store update can break it.
 > Tested on one phone so far: see [Tested on](#tested-on). Not affiliated with Google.
 
-| Accounts | Settings | Colours |
-|---|---|---|
-| ![Main screen: the paying account outside the wallet, the others in the pocket](docs/main-en.jpg) | ![Settings: language, leather colour, privacy, tile, restore](docs/settings-en.jpg) | ![The same screen in burgundy leather](docs/burgundy-en.jpg) |
+| Guide | Accounts | Settings | Colours |
+|---|---|---|---|
+| ![Animated guide: a hand drags a card up out of the pocket, then browses sideways](docs/guide-en.gif) | ![Main screen: the paying account outside the wallet, the others in the pocket](docs/main-en.jpg) | ![Settings: language, leather colour, privacy, tile, restore](docs/settings-en.jpg) | ![The same screen in burgundy leather](docs/burgundy-en.jpg) |
 
 *Accounts, names and photos in the screenshots are made up. They come from a copy of the app filled with sample data.*
 
@@ -20,7 +22,7 @@ I have two Google accounts on my phone, and the balance is in the second one. Ev
 kept charging the first. The usual answers are to install the app again from the other account, sign the
 first account out, or clear the Play Store's data. I wanted to do none of these.
 
-The Play Store keeps one account per installed app. Play Hesap changes that record for all of your apps at once.
+The Play Store keeps one account per installed app. Play Account Switcher changes that record for all of your apps at once.
 
 ## What it does
 
@@ -63,13 +65,14 @@ If it works or fails on another phone or Play Store version, please open an issu
 
 ## Install and use
 
-1. Download the APK from [Releases](https://github.com/furkan-karapinar/Play-Hesap/releases) and install it.
-2. Open it and allow root. In KernelSU, turn on superuser for Play Hesap in the manager app.
-3. Swipe sideways to find the account, then swipe its card up.
+1. Download the APK from [Releases](https://github.com/furkan-karapinar/Play-Account-Switcher/releases) and install it.
+2. Open it and allow root. In KernelSU, turn on superuser for Play Account Switcher in the manager app.
+3. Swipe sideways to find the account, then swipe its card up. A short animated guide shows this on the
+   first start; the question mark at the bottom left opens it again.
 4. If a game or app was open, close it and open it again.
 5. Before you confirm a purchase, check the account shown on Google Play's own payment sheet.
 
-**To undo:** Settings → Restore original accounts. Do this before you uninstall Play Hesap; uninstalling
+**To undo:** Settings → Restore original accounts. Do this before you uninstall Play Account Switcher; uninstalling
 it does not change the accounts back.
 
 ## How it works
@@ -90,7 +93,7 @@ The Play Store has two databases that matter here:
 - `library.db` lists which account owns which app.
 
 From testing: the Play Store charges the account in `localappstate.db` **if** that account owns the app. If
-not, it falls back to the first account that does. This is why Play Hesap only touches apps the chosen
+not, it falls back to the first account that does. This is why Play Account Switcher only touches apps the chosen
 account owns, and why the counter follows the same rule.
 
 The Play Store caches these records in memory, so it is force-stopped before the change. Its data is not cleared.
@@ -127,7 +130,7 @@ Apart from that photo download, the app makes no network requests. It has no ser
 |---|---|
 | `…/com.android.vending/databases/localappstate.db` | Only the `account` column of the `appstate` table |
 | `/data/adb/playhesap/ilk-yedek.tsv` | Created by the app: the original account of each app. Deleted after a restore |
-| Play Hesap's own data | Language, colour, masking, last chosen account, downloaded profile photos |
+| Play Account Switcher's own data | Language, colour, masking, last chosen account, downloaded profile photos |
 
 `…` stands for `/data/data`.
 
@@ -137,12 +140,12 @@ You need Bash (Git Bash on Windows), JDK 17 or later, and the Android SDK with p
 36.0.0. There is no Gradle and there are no libraries.
 
 ```bash
-git clone https://github.com/furkan-karapinar/Play-Hesap.git
-cd Play-Hesap
+git clone https://github.com/furkan-karapinar/Play-Account-Switcher.git
+cd Play-Account-Switcher
 ./build.sh
 ```
 
-This writes `PlayHesap.apk`, signed with your Android debug key (`~/.android/debug.keystore`). Set
+This writes `PlayAccountSwitcher.apk`, signed with your Android debug key (`~/.android/debug.keystore`). Set
 `ANDROID_HOME` if the SDK is not in its default folder. An APK you build cannot update one from Releases,
 because the signing keys differ.
 
@@ -165,6 +168,7 @@ every phone or Play Store version. Use it at your own risk.
 
 ## Licence
 
-[MIT](LICENSE). The Rubik font is under the [SIL Open Font License](licenses/Rubik-OFL.txt).
+[MIT](LICENSE), © Furkan Karapınar. You may use, change and share the code as long as you keep the copyright
+notice and the licence text. The Rubik font is under the [SIL Open Font License](licenses/Rubik-OFL.txt).
 
 Google Play and Android are trademarks of Google LLC. This project is not made or endorsed by Google.

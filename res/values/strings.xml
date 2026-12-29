@@ -18,7 +18,7 @@
     <string name="retry">Try again</string>
     <string name="root_yes">Root access granted</string>
     <string name="root_no">No root access</string>
-    <string name="no_root">Couldn’t get root access. Allow root for Play Hesap in KernelSU or Magisk.</string>
+    <string name="no_root">Couldn’t get root access. Allow root for Play Account Switcher in KernelSU or Magisk.</string>
     <string name="play_unreadable">Couldn’t read the Play Store records.</string>
     <string name="error">Error: %s</string>
     <string name="unusable">Can’t be used in any app</string>
@@ -38,7 +38,7 @@
     <string name="hide_sub">Masks the email address and name on the cards.</string>
     <string name="tile_add">Add Quick Settings tile</string>
     <string name="tile_add_sub">Switch to the next account from the notification shade.</string>
-    <string name="tile_manual">Edit the Quick Settings panel and drag in the Play Hesap tile.</string>
+    <string name="tile_manual">Edit the Quick Settings panel and drag in the Play Account Switcher tile.</string>
     <string name="restore">Restore original accounts</string>
     <string name="restore_sub">Every app goes back to the account it used before the first switch.</string>
     <string name="restore_none">Nothing to restore: no account has been switched yet.</string>
@@ -51,4 +51,16 @@
     <string name="source">Source code on GitHub</string>
     <string name="tile_switching">Switching…</string>
     <string name="tile_single">No other account</string>
+    <string name="help">How to use</string>
+    <string name="guide_card">Account %d</string>
+    <string name="guide_root_title">Root is required</string>
+    <string name="guide_root">The Play Store’s account record can only be changed with root. Allow Play Account Switcher in KernelSU or Magisk. The app does not work without it.</string>
+    <string name="guide_up_title">Swipe up to pick</string>
+    <string name="guide_up">Drag a card up out of the pocket. All apps that account can use will charge it.</string>
+    <string name="guide_side_title">Swipe sideways to browse</string>
+    <string name="guide_side">With more than two accounts, find the others by swiping left and right.</string>
+    <string name="guide_next">Next</string>
+    <string name="guide_skip">Skip</string>
+    <string name="guide_start">Start</string>
+    <string name="developer">Developer</string>
 </resources>

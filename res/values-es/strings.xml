@@ -18,7 +18,7 @@
     <string name="retry">Reintentar</string>
     <string name="root_yes">Acceso root concedido</string>
     <string name="root_no">Sin acceso root</string>
-    <string name="no_root">No se obtuvo acceso root. Permite root para Play Hesap en KernelSU o Magisk.</string>
+    <string name="no_root">No se obtuvo acceso root. Permite root para Play Account Switcher en KernelSU o Magisk.</string>
     <string name="play_unreadable">No se pudieron leer los datos de Play Store.</string>
     <string name="error">Error: %s</string>
     <string name="unusable">No se puede usar en ninguna app</string>
@@ -38,7 +38,7 @@
     <string name="hide_sub">Oculta parte del correo y del nombre en las tarjetas.</string>
     <string name="tile_add">Añadir botón de Ajustes rápidos</string>
     <string name="tile_add_sub">Pasa a la siguiente cuenta desde el panel de notificaciones.</string>
-    <string name="tile_manual">Edita los Ajustes rápidos y arrastra el botón Play Hesap.</string>
+    <string name="tile_manual">Edita los Ajustes rápidos y arrastra el botón Play Account Switcher.</string>
     <string name="restore">Restaurar las cuentas originales</string>
     <string name="restore_sub">Cada app vuelve a la cuenta que usaba antes del primer cambio.</string>
     <string name="restore_none">Nada que restaurar: aún no se ha cambiado ninguna cuenta.</string>
@@ -51,4 +51,16 @@
     <string name="source">Código fuente en GitHub</string>
     <string name="tile_switching">Cambiando…</string>
     <string name="tile_single">No hay otra cuenta</string>
+    <string name="help">Cómo se usa</string>
+    <string name="guide_card">Cuenta %d</string>
+    <string name="guide_root_title">Se necesita root</string>
+    <string name="guide_root">El registro de cuenta de Play Store solo se puede cambiar con root. Permite Play Account Switcher en KernelSU o Magisk. Sin root, la app no funciona.</string>
+    <string name="guide_up_title">Desliza arriba para elegir</string>
+    <string name="guide_up">Saca una tarjeta del bolsillo hacia arriba. Todas las apps que pueden usar esa cuenta cobrarán en ella.</string>
+    <string name="guide_side_title">Desliza a los lados para buscar</string>
+    <string name="guide_side">Si tienes más de dos cuentas, desliza a izquierda y derecha para ver las demás.</string>
+    <string name="guide_next">Siguiente</string>
+    <string name="guide_skip">Omitir</string>
+    <string name="guide_start">Empezar</string>
+    <string name="developer">Desarrollador</string>
 </resources>

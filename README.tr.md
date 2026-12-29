@@ -1,4 +1,6 @@
-# Play Hesap
+![Play Account Switcher: deri cüzdandan çekilen bir kart](docs/banner-tr.jpg)
+
+# Play Account Switcher
 
 **Root'lu bir Android telefonda uygulama içi satın almaların hangi Google hesabından ödeneceğini seçin. Uygulama silmeden, hesaptan çıkmadan, veri temizlemeden.**
 
@@ -8,9 +10,9 @@
 > **Root** gerekir. Uygulama, Play Store'un kendi veritabanını değiştirir; bir Play Store güncellemesi onu
 > bozabilir. Şimdiye kadar tek telefonda denendi: [Denendiği sürümler](#denendiği-sürümler). Google ile bağlantısı yoktur.
 
-| Hesaplar | Ayarlar | Renkler |
-|---|---|---|
-| ![Ana ekran: ödeme yapan hesap cüzdanın dışında, diğerleri cepte](docs/main-tr.jpg) | ![Ayarlar: dil, deri rengi, gizlilik, kutucuk, geri yükleme](docs/settings-tr.jpg) | ![Aynı ekran lacivert deriyle](docs/navy-tr.jpg) |
+| Tanıtım | Hesaplar | Ayarlar | Renkler |
+|---|---|---|---|
+| ![Animasyonlu tanıtım: bir el kartı cepten yukarı çekiyor, sonra yana kaydırıyor](docs/guide-tr.gif) | ![Ana ekran: ödeme yapan hesap cüzdanın dışında, diğerleri cepte](docs/main-tr.jpg) | ![Ayarlar: dil, deri rengi, gizlilik, kutucuk, geri yükleme](docs/settings-tr.jpg) | ![Aynı ekran lacivert deriyle](docs/navy-tr.jpg) |
 
 *Ekran görüntülerindeki hesaplar, adlar ve fotoğraflar uydurmadır. Uygulamanın örnek veriyle doldurulmuş bir kopyasından alındı.*
 
@@ -20,7 +22,7 @@ Telefonumda iki Google hesabı var, bakiyem ikincisinde. Yüklü uygulamalar ise
 istiyordu. Bilinen yollar uygulamayı öbür hesaptan yeniden kurmak, birinci hesaptan çıkmak ya da Play
 Store'un verilerini silmek. Hiçbirini yapmak istemedim.
 
-Play Store, yüklü her uygulama için bir hesap kaydı tutuyor. Play Hesap bu kaydı bütün uygulamalarda tek
+Play Store, yüklü her uygulama için bir hesap kaydı tutuyor. Play Account Switcher bu kaydı bütün uygulamalarda tek
 seferde değiştiriyor.
 
 ## Ne yapar
@@ -65,13 +67,14 @@ Başka bir telefonda ya da Play Store sürümünde denerseniz sonucu bu bilgiler
 
 ## Kurulum ve kullanım
 
-1. APK'yı [Releases](https://github.com/furkan-karapinar/Play-Hesap/releases) sayfasından indirip kurun.
+1. APK'yı [Releases](https://github.com/furkan-karapinar/Play-Account-Switcher/releases) sayfasından indirip kurun.
 2. Uygulamayı açıp root izni verin. KernelSU'da izni yönetici uygulamasından açmanız gerekir.
-3. Sağa sola kaydırıp hesabı bulun, kartını yukarı kaydırın.
+3. Sağa sola kaydırıp hesabı bulun, kartını yukarı kaydırın. İlk açılışta kısa bir animasyon bunu gösterir;
+   sol alttaki soru işareti onu yeniden açar.
 4. Açık bir oyun ya da uygulama varsa kapatıp yeniden açın.
 5. Satın almayı onaylamadan önce Google Play'in ödeme penceresinde yazan hesaba bakın.
 
-**Geri almak için:** Ayarlar → İlk haline döndür. Bunu Play Hesap'ı kaldırmadan önce yapın; uygulamayı
+**Geri almak için:** Ayarlar → İlk haline döndür. Bunu Play Account Switcher'ı kaldırmadan önce yapın; uygulamayı
 kaldırmak hesapları eski haline getirmez.
 
 ## Nasıl çalışıyor
@@ -92,7 +95,7 @@ Burada Play Store'un iki veritabanı önemli:
 - `library.db` hangi uygulamanın hangi hesaba ait olduğunu tutuyor.
 
 Denemelerde görülen kural şu: Play Store, `localappstate.db`'deki hesap uygulamaya **sahipse** ödemeyi ondan
-alıyor. Sahip değilse uygulamaya sahip ilk hesaba dönüyor. Play Hesap bu yüzden yalnızca seçilen hesabın sahip
+alıyor. Sahip değilse uygulamaya sahip ilk hesaba dönüyor. Play Account Switcher bu yüzden yalnızca seçilen hesabın sahip
 olduğu uygulamalara dokunuyor; sayaç da aynı kuralı izliyor.
 
 Play Store bu kayıtları bellekte de tuttuğu için değişiklikten önce durduruluyor. Verileri silinmiyor.
@@ -129,7 +132,7 @@ Bu indirme dışında uygulama ağa bağlanmaz. Sunucusu, analitiği ve reklamı
 |---|---|
 | `…/com.android.vending/databases/localappstate.db` | Yalnızca `appstate` tablosunun `account` sütunu |
 | `/data/adb/playhesap/ilk-yedek.tsv` | Uygulamanın oluşturduğu yedek: her uygulamanın ilk hesabı. Geri yüklemeden sonra silinir |
-| Play Hesap'ın kendi verileri | Dil, renk, maskeleme, son seçilen hesap, indirilen profil fotoğrafları |
+| Play Account Switcher'ın kendi verileri | Dil, renk, maskeleme, son seçilen hesap, indirilen profil fotoğrafları |
 
 `…` yerine `/data/data` gelir.
 
@@ -139,12 +142,12 @@ Bash (Windows'ta Git Bash), JDK 17 veya üstü ve platform 36 ile build-tools 36
 yeterli. Gradle ve ek kitaplık yok.
 
 ```bash
-git clone https://github.com/furkan-karapinar/Play-Hesap.git
-cd Play-Hesap
+git clone https://github.com/furkan-karapinar/Play-Account-Switcher.git
+cd Play-Account-Switcher
 ./build.sh
 ```
 
-Çıkan `PlayHesap.apk`, Android hata ayıklama anahtarınızla (`~/.android/debug.keystore`) imzalanır. SDK
+Çıkan `PlayAccountSwitcher.apk`, Android hata ayıklama anahtarınızla (`~/.android/debug.keystore`) imzalanır. SDK
 varsayılan klasöründe değilse `ANDROID_HOME` değişkenini ayarlayın. Kendi derlediğiniz APK, Releases'tekinin
 üstüne kurulamaz; imzaları farklıdır.
 
@@ -167,6 +170,7 @@ sürümü için destek sözü veremem. Kullanım sorumluluğu size aittir.
 
 ## Lisans
 
-[MIT](LICENSE). Rubik yazı tipi [SIL Open Font License](licenses/Rubik-OFL.txt) ile dağıtılır.
+[MIT](LICENSE), © Furkan Karapınar. Telif satırını ve lisans metnini koruduğunuz sürece kodu kullanabilir,
+değiştirebilir ve paylaşabilirsiniz. Rubik yazı tipi [SIL Open Font License](licenses/Rubik-OFL.txt) ile dağıtılır.
 
 Google Play ve Android, Google LLC'nin markalarıdır. Bu proje Google tarafından yapılmamış ya da onaylanmamıştır.
