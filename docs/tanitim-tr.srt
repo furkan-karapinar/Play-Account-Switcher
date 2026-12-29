@@ -1,0 +1,82 @@
+﻿1
+00:00:00,350 --> 00:00:02,993
+Telefonumda birden fazla Google hesabı kullanıyorum.
+
+2
+00:00:03,193 --> 00:00:06,301
+Her birinde farklı bakiyelerim ve avantajlı kampanyalar var.
+
+3
+00:00:06,771 --> 00:00:09,776
+Ama uygulamalar satın almada hep aynı hesabı kullanıyordu.
+
+4
+00:00:10,246 --> 00:00:15,687
+Hesabı değiştirmek için uygulamayı silmek, hesaptan
+çıkmak ya da Play Store verisini temizlemek istemedim.
+
+5
+00:00:16,157 --> 00:00:20,872
+Biraz konuyu araştırınca Play Store'un her
+uygulama için bir hesap kaydı tuttuğunu öğrendim.
+
+6
+00:00:21,342 --> 00:00:23,829
+Satın almada da bu kayıttaki hesap kullanılıyor.
+
+7
+00:00:24,299 --> 00:00:26,993
+Android, bu kaydı diğer uygulamalara kapalı tutuyor.
+
+8
+00:00:27,193 --> 00:00:30,250
+Ben de kaydı root yetkisiyle değiştiren bir uygulama yazdım.
+
+9
+00:00:30,720 --> 00:00:32,845
+Hesaplar cüzdandaki kartlar gibi duruyor.
+
+10
+00:00:33,045 --> 00:00:37,241
+Birini yukarı kaydırınca, o hesapta bulunan
+uygulamaların ödeme hesabı değişiyor.
+
+11
+00:00:37,711 --> 00:00:43,359
+Kart kayınca uygulama önce Play Store'u durduruyor,
+kayıtların ilk hâlini saklıyor, sonra yeni hesabı yazıyor.
+
+12
+00:00:43,829 --> 00:00:46,368
+Play Store yeniden açılınca artık bu kaydı okuyor.
+
+13
+00:00:46,838 --> 00:00:49,584
+İstersem bütün kayıtları ilk hâline döndürebiliyorum.
+
+14
+00:00:50,054 --> 00:00:53,370
+Bildirim panelindeki kutucukla da sıradaki hesaba geçebiliyorum.
+
+15
+00:00:53,840 --> 00:00:56,794
+Artık hangi hesaptan ödeyeceğimi tek hareketle seçiyorum.
+
+16
+00:00:57,264 --> 00:01:02,548
+Başka hesabımdaki bakiyeyi ya da kampanyayı kullanmak
+için uygulamayı silip yeniden kurmam gerekmiyor.
+
+17
+00:01:03,018 --> 00:01:06,004
+Kaynak kodu GitHub'da, MIT lisansıyla herkese açık.
+
+18
+00:01:06,474 --> 00:01:09,116
+İsteyen kodu inceleyip kendine göre geliştirebilir.
+
+19
+00:01:09,586 --> 00:01:14,975
+Başka sorunları nasıl çözdüğümü merak ederseniz,
+diğer projelerime de GitHub profilimden bakabilirsiniz.
+

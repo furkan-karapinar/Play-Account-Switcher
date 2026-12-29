@@ -10,6 +10,11 @@
 > **Root** gerekir. Uygulama, Play Store'un kendi veritabanını değiştirir; bir Play Store güncellemesi onu
 > bozabilir. Şimdiye kadar tek telefonda denendi: [Denendiği sürümler](#denendiği-sürümler). Google ile bağlantısı yoktur.
 
+https://github.com/user-attachments/assets/4dab0df0-3059-41b1-b9f3-5d66b7a91da7
+
+Tanıtım filmi: 1 dk 16 sn, sesli · [filmi indir](docs/tanitim-tr.mp4?raw=true) · [altyazı](docs/tanitim-tr.srt)  
+*Filmdeki satın alma ekranları temsilî çizimdir, hesaplar örnektir. Ses yapay seslendirmedir.*
+
 | Tanıtım | Hesaplar | Ayarlar | Renkler |
 |---|---|---|---|
 | ![Animasyonlu tanıtım: bir el kartı cepten yukarı çekiyor, sonra yana kaydırıyor](docs/guide-tr.gif) | ![Ana ekran: ödeme yapan hesap cüzdanın dışında, diğerleri cepte](docs/main-tr.jpg) | ![Ayarlar: dil, deri rengi, gizlilik, kutucuk, geri yükleme](docs/settings-tr.jpg) | ![Aynı ekran lacivert deriyle](docs/color-tr.jpg) |
